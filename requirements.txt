@@ -1,0 +1,45 @@
+# Core packages
+numpy
+pandas
+scikit-learn==1.6.1
+imbalanced-learn
+tqdm
+
+# ML models
+xgboost
+lightgbm
+catboost
+pytorch-tabnet
+
+# NLP / Transformers
+torch~=2.4.0 --index-url https://download.pytorch.org/whl/cpu
+sentence_transformers
+transformers[torch]
+datasets
+peft
+accelerate
+trl
+bitsandbytes
+
+# LoRA + inference
+hf_xet
+
+# Explainability
+shap
+matplotlib
+
+# Utilities / I/O / Cloud
+boto3
+botocore
+s3fs
+PyYAML
+setuptools
+wheel
+ipython
+ipywidgets
+holidays==0.68
+
+# AI Platform SDKs
+ai-core-sdk
+ai-api-client-sdk
+databricks-connect
